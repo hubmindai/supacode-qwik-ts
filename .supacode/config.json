@@ -1,0 +1,7 @@
+{
+  "template": "supacode-qwik-ts",
+  "brandSystem": "v5",
+  "edisonVoice": true,
+  "supplyChainBudget": "conservative",
+  "outputMode": "ssr+static-adapter"
+}

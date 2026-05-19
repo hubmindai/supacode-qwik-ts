@@ -1,0 +1,6 @@
+# SupaCode Qwik Starter
+> SSR-first Qwik City scaffold with the SupaCode SEO/AEO toolkit colocated.
+
+## Core pages
+- [Home](https://example.supacode.dev/): What's in the starter.
+- [About](https://example.supacode.dev/about): Architecture and file map.
